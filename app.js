@@ -8,7 +8,7 @@ app.get("/", (req, res) => {
       <head><title>Hola Mundo</title></head>
       <body style="font-family: Arial; text-align: center; margin-top: 100px;">
         <h1>¡Hola Mundo! 🚀</h1>
-        <p>Práctica Final DevOps CI/CD - ITLA</p>
+        <p>Práctica Final DevOps CI/CD - ITLA | Desplegado con GitHub Actions ✅</p>
       </body>
     </html>
   `);
